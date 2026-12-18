@@ -15,6 +15,7 @@ MVP do módulo de **Análise de Dados e Boas Práticas** (pós-graduação em An
 | `MVP_Flora_Fernandes.ipynb` | Notebook com todo o relatório (problema, dados, análise exploratória, decisões D1–D4, conclusões e checklist) |
 | `vigitel_reduzido.csv` | Base reduzida (833.217 linhas e 24 colunas) usada pelo notebook, em repositório separado: https://github.com/floratfernandes/Vigitel-Reduzido |
 |`orientacoes-vigitel-2006-2024.pdf` | Orientações do ministério da saúde sobre a utilização dos dados das pesquisas |
+|`dicionario-vigitel-2006-2024.xlsxp` | Dicionário completo da pesquisa vigitel. Os códigos da cidade estão contidos nessa tabela|
 
 
 ## Como reproduzir
